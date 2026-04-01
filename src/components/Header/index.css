@@ -1,0 +1,13 @@
+/* Write your CSS code here */
+
+.Header-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-top: 5%;
+  background-color: pink;
+  background-size: cover;
+  height: 100%;
+  padding: 15px;
+}

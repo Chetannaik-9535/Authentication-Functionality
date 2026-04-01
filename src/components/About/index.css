@@ -1,0 +1,12 @@
+/* Write your CSS code here */
+
+.About-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 5%;
+  background-color: coral;
+  background-size: cover;
+  height: 100vh;
+}
